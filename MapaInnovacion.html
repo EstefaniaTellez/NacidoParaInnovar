@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Conceptual: Nacido para Innovar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 30px;
+            background-color: #F8F9FA; /* Fondo muy claro */
+            color: #343a40;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #004AAD; /* Azul corporativo */
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 10px;
+            font-size: 3em;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        /* Estilos del Mapa Conceptual */
+        #conceptual-map {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding: 20px 0;
+        }
+        .node {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); /* Sombra suave para "flotar" */
+            width: 90%;
+            max-width: 1000px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .node:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        .node-title {
+            font-size: 1.8em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid;
+        }
+        
+        /* Líneas de Conexión Estilizadas */
+        .connection-line {
+            width: 5px;
+            height: 40px;
+            background: linear-gradient(to bottom, #00A99D, #004AAD); /* Degradado Teal a Azul */
+            margin: 0 auto;
+            border-radius: 5px;
+        }
+
+        /* Estilos Específicos para Sub-Nodos */
+        .sub-nodes-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        .sub-node {
+            background-color: #f0f7f7; /* Fondo sutilmente diferente */
+            border: 1px solid #00A99D;
+            border-radius: 10px;
+            padding: 20px;
+            width: 30%;
+            min-width: 280px;
+            text-align: left;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+        .sub-node-title {
+            font-weight: 600;
+            color: #004AAD;
+            border-bottom: 2px dashed #00A99D;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        /* Estilos para Tablas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.95em;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 12px 15px;
+            text-align: left;
+        }
+        th {
+            background-color: #004AAD;
+            color: #ffffff;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background-color: #f7f7f7; /* Rayas para mejor lectura */
+        }
+        .seven-steps-table td:nth-child(1) {
+            font-weight: 700;
+            text-align: center;
+            background-color: #E8F8F8; /* Fondo claro para los números de paso */
+            color: #00A99D;
+            font-size: 1.1em;
+        }
+
+        /* Estilos para listas (Ítems clave) */
+        ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+        ul li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 25px;
+        }
+        ul li::before {
+            content: '★'; /* Usar un ícono de estrella o check */
+            color: #FF5733; /* Naranja de acento */
+            font-weight: bold;
+            font-size: 1.2em;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+        
+        /* Colores específicos para títulos de nodo */
+        .node-title.color-1 { color: #00A99D; border-color: #00A99D; }
+        .node-title.color-2 { color: #FF5733; border-color: #FF5733; }
+        .node-title.color-3 { color: #004AAD; border-color: #004AAD; }
+        .node-title.color-4 { color: #9b59b6; border-color: #9b59b6; }
+
+    </style>
+</head>
+<body>
+
+    <h1>NACIDO PARA INNOVAR</h1>
+    <ul>Hecho por: Estefania Tellez Moreno</ul>
+
+
+    <div id="conceptual-map">
+
+        <div class="node">
+            <div class="node-title color-1">I. La Premisa Central: La Innovación como Hábito</div>
+            <p><strong>La Innovación es el reto fundamental y la clave para la supervivencia de la organización.</strong></p>
+            <ul>
+                <li>Innovar (Proceso): Buscar, desarrollar y aplicar <strong>sistemáticamente</strong> nuevas ideas que creen valor.</li>
+                <li>Objetivo: Construir un <strong>Motor de Innovación</strong> que movilice a todo el personal.</li>
+                <li>Implicaciones Clave: <strong>Universal</strong> (todos), <strong>Sistemático</strong> (continuo) y <strong>Orientado a la Búsqueda</strong> (activo).</li>
+            </ul>
+        </div>
+        <div class="connection-line"></div>
+
+        <div class="node">
+            <div class="node-title color-2">II. Los Dos Motores Gemelos de la Organización</div>
+            <p>Toda organización debe dominar simultáneamente dos actividades con mentalidades opuestas:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Motor</th>
+                        <th>Reto Principal</th>
+                        <th>Mentalidad</th>
+                        <th>Enfoque</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1. <strong>Ejecución</strong></td>
+                        <td>Ser excelente en lo que se hace <strong>hoy</strong>.</td>
+                        <td><strong>De Adentro hacia Afuera</strong> (centrado en la empresa).</td>
+                        <td>Eficiencia, Procesos internos, Calidad.</td>
+                    </tr>
+                    <tr>
+                        <td>2. <strong>Innovación</strong></td>
+                        <td><strong>Repensar, reimaginar</strong> para el futuro.</td>
+                        <td><strong>De Afuera hacia Adentro</strong> (centrado en el cliente).</td>
+                        <td>Necesidades, deseos e insatisfacciones del mercado.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="connection-line"></div>
+
+        <div class="node">
+            <div class="node-title color-3">III. El Marco "Built to Innovate" (BTI)</div>
+            <p>El motor innovador se impulsa por la interacción de <strong>Tres Procesos</strong> y <strong>Tres Niveles</strong>.</p>
+
+            <div class="sub-nodes-container">
+
+                <div class="sub-node">
+                    <div class="sub-node-title">A. Tres Procesos Clave (Actividades)</div>
+                    <ul>
+                        <li>1. <strong>Creación</strong>: Generar continuamente nuevas ideas. (Impulsor: Primera Línea)</li>
+                        <li>2. <strong>Integración</strong>: Conectar capacidades, evaluar y seleccionar ideas. (Impulsor: Nivel Medio)</li>
+                        <li>3. <strong>Replanteamiento</strong>: Cuestionar la estrategia y el <em>statu quo</em>. (Impulsor: Alto Nivel)</li>
+                    </ul>
+                </div>
+
+                <div class="sub-node">
+                    <div class="sub-node-title">C. Tres Niveles de Contribución (Funciones)</div>
+                    <ul>
+                        <li>1. <strong>Innovadores de Primera Línea</strong>: Inician el motor (Creación / Pasos 1-3).</li>
+                        <li>2. <strong>Coaches de Nivel Medio</strong>: Conectan recursos y apoyan (Integración / Pasos 4-5).</li>
+                        <li>3. <strong>Líderes de Alto Nivel</strong>: Modelan la disposición y eliminan obstáculos (Replanteamiento / Paso 6).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="connection-line" style="height: 30px; background: linear-gradient(to bottom, #004AAD, #00A99D);"></div>
+
+        <div class="node">
+            <div class="node-title color-4">III.B. El Proceso de Innovación en Siete Pasos (BTI)</div>
+            <p>Ejecución metódica de la <strong>Creación</strong> e <strong>Integración</strong> para transformar una idea inicial en valor.</p>
+            <table class="seven-steps-table">
+                <thead>
+                    <tr>
+                        <th style="width: 10%;">Paso</th>
+                        <th style="width: 30%;">Acción Principal</th>
+                        <th style="width: 60%;">Objetivo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1. Buscar</td>
+                        <td>Identificar la oportunidad.</td>
+                        <td>Detectar problemas, necesidades insatisfechas o tendencias emergentes.</td>
+                    </tr>
+                    <tr>
+                        <td>2. Desarrollar</td>
+                        <td>Generar la idea.</td>
+                        <td>Formular la solución, el concepto o el nuevo proceso.</td>
+                    </tr>
+                    <tr>
+                        <td>3. Experimentar</td>
+                        <td>Probar la idea.</td>
+                        <td>Realizar prototipos rápidos y baratos para obtener datos y *feedback*.</td>
+                    </tr>
+                    <tr>
+                        <td>4. Evaluar</td>
+                        <td>Analizar el experimento.</td>
+                        <td>Determinar si la idea es viable, valiosa y merece inversión.</td>
+                    </tr>
+                    <tr>
+                        <td>5. Refinar</td>
+                        <td>Perfeccionar la innovación.</td>
+                        <td>Ajustar el concepto basado en los aprendizajes.</td>
+                    </tr>
+                    <tr>
+                        <td>6. Escalar</td>
+                        <td>Implementar la innovación.</td>
+                        <td>Llevar la innovación exitosa al resto de la organización, el mercado o los procesos.</td>
+                    </tr>
+                    <tr>
+                        <td>7. Sostener</td>
+                        <td>Mantener y capitalizar.</td>
+                        <td>Asegurar que la innovación se convierta en rutina y prepararse para la próxima iteración.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="connection-line"></div>
+
+        <div class="node">
+            <div class="node-title color-2">IV. Rasgos de una Organización "Built to Innovate"</div>
+            <p>Características esenciales para dominar la innovación (Impulsadas por la BTI):</p>
+            <ul>
+                <li><strong>Creatividad e Iniciativa Individual</strong>: Inspirar a todo el personal a generar ideas.</li>
+                <li><strong>Vínculo y Aprovechamiento</strong>: Conectar las ideas y recursos a través de una red coordinada (Integración).</li>
+                <li><strong>Cuestionamiento Continuo</strong>: Poner en duda los supuestos del negocio (Replanteamiento).</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
